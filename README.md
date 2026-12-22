@@ -4,6 +4,8 @@ The optional server plugin for [Batman Modpack](https://steamcommunity.com/share
 
 **[Download Batman-Modpack-Plugin.zip](../../releases/latest/download/Batman-Modpack-Plugin.zip)**
 
+By downloading, you agree to the [UVantage Terms of Service](https://uvantage.net/terms).
+
 Only the server installs this. Players just need the Workshop mod.
 
 ## Install
